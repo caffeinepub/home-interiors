@@ -1,0 +1,14 @@
+type ContactSubmission = 
+ record {
+   email: text;
+   id: nat;
+   mobile: text;
+   name: text;
+   timestamp: int;
+   workDetails: text;
+ };
+service : {
+  getContacts: () -> (vec ContactSubmission) query;
+  submitContact: (name: text, email: text, mobile: text, workDetails:
+   text) -> (bool);
+}
